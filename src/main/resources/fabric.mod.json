@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "multiupgrader",
+  "version": "${version}",
+  "name": "Multi-Upgrader",
+  "description": "Detailed multi-item upgrader table (+1 to +10) with batch selection, catalyst tiers, upgrade profiles, and protection cores.",
+  "authors": [
+    "MultiUpgrader"
+  ],
+  "license": "MIT",
+  "icon": "assets/multiupgrader/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.multiupgrader.MultiUpgraderMod"
+    ],
+    "client": [
+      "com.multiupgrader.MultiUpgraderClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

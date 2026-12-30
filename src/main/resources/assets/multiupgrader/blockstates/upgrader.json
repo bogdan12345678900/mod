@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "multiupgrader:block/upgrader"
+    }
+  }
+}
